@@ -1,0 +1,19 @@
+<resources>
+    <string name="help_message">我需要帮助，请尽快回电。</string>
+    <string name="safe_message">我现在安全，请放心。</string>
+    <string name="position">我的位置（%1$s）\n纬度 %2$s\n经度 %3$s</string>
+    <string name="accuracy">精度约 %1$d 米</string>
+    <string name="save_failed">未能更新家人电话，请重试。</string>
+    <string name="signal_failed">无法响铃或振动，请检查静音和勿扰设置。</string>
+    <string name="dial_failed">无法打开拨号应用，请检查手机设置。</string>
+    <string name="sms_failed">无法打开短信应用，请检查手机设置。</string>
+    <string name="settings_failed">无法打开设置，请在系统设置中检查定位权限。</string>
+    <string name="request_check_in">请家人报平安</string>
+    <string name="request_message">你现在还好吗？方便时请回个电话或短信报平安。如果需要我来接你，可以告诉我你在哪里。</string>
+    <string name="request_hint">由家人决定是否回复。这条短信不会附上你的位置。</string>
+    <string name="review">查看本机通话和短信</string>
+    <string name="review_hint">你可以打开系统应用，和家人一起查看这台手机上的记录。FindYou 不会读取或转发内容。</string>
+    <string name="view_calls">打开通话记录</string>
+    <string name="view_messages">打开短信应用</string>
+    <string name="calls_failed">无法直接打开通话记录，请在电话应用中查看。</string>
+</resources>
